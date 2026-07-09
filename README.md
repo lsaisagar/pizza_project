@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pizza-Chain-Reviews
 #### Author: Alexandra (Sasha) Tribe
 
@@ -117,3 +118,6 @@ Then you can go straight to [the notebook](pizza-chain-reviews/notebook_pizza) a
 
 ## Acknowledgement
 - Thank you to Xander Talent peer for the moral support
+=======
+# pizza_project
+>>>>>>> ded158eb17575f4d000f3b06b92f1b920657c597
